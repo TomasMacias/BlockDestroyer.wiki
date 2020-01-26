@@ -7,7 +7,7 @@
 
 # Contenidos del juego:
 + [Instrucciones](https://github.com/TomasMacias/BlockDestroyer/wiki/Instrucciones)
-+ [PowerUp]
++ [PowerUp](https://github.com/TomasMacias/BlockDestroyer/wiki/PowerUp)
 + [Niveles]
 + [Mejoras pendientes]
 + [Pagina web del autor](https://github.com/TomasMacias)
