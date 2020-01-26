@@ -1,7 +1,7 @@
 # Block Destroyer (Arkanoid) de Tomas Macias Castela
->**Fecha:** 26/01/2020
+>**Fecha:** 26/01
 
->**Curso:** 2019/2020
+>**Año:** 2020
 
 > ![](https://github.com/TomasMacias/Materiales/blob/master/gif.gif)
 
