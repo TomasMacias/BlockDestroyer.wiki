@@ -4,3 +4,10 @@
 >**Curso:** 2019/2020
 
 > ![](https://github.com/TomasMacias/Materiales/blob/master/gif.gif)
+
+# Contenidos del juego:
++ [Instrucciones]
++ [PowerUp]
++ [Niveles]
++ [Mejoras pendientes]
++ [Pagina web del autor](https://github.com/TomasMacias)
