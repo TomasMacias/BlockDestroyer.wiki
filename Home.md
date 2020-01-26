@@ -6,7 +6,7 @@
 > ![](https://github.com/TomasMacias/Materiales/blob/master/gif.gif)
 
 # Contenidos del juego:
-+ [Instrucciones]
++ [Instrucciones](https://github.com/TomasMacias/BlockDestroyer/wiki/Instrucciones)
 + [PowerUp]
 + [Niveles]
 + [Mejoras pendientes]
