@@ -6,7 +6,7 @@
 > ![](https://github.com/TomasMacias/Materiales/blob/master/gif.gif)
 
 ### Como jugar
-+ [Manual de juego]
++ [Manual de juego](https://github.com/TomasMacias/BlockDestroyer/wiki/Manual-de-juego)
 ### Contenidos del juego:
 + [Instrucciones](https://github.com/TomasMacias/BlockDestroyer/wiki/Instrucciones)
 + [PowerUp](https://github.com/TomasMacias/BlockDestroyer/wiki/PowerUp)
